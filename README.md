@@ -2,16 +2,6 @@
 
 An original free-roaming urban district, based on the movement rules and flat-road vehicle physics from the supplied Hit & Run browser project. This is a separate Vite/Three.js project, not a complete fork or replacement of the original campaign. The original GitHub repository is unchanged.
 
-## Publish to GitHub Pages (no local Node.js needed)
-
-1. Confirm rights to publicly distribute all included third-party models and textures (see asset notes below).
-2. Create a new repository named `Urban-Quarter` on GitHub. On a free account it must be public for Pages. Use `main` as its default branch.
-3. Use GitHub Desktop to clone the repository, copy the contents of this extracted package into the clone (including `.github`, `.gitignore` and `vite.config.js`), commit, and push. The Honda GLB exceeds the browser upload limit of 25 MiB but is below the normal Git 100 MiB limit, so use GitHub Desktop rather than the website uploader. On macOS press Command+Shift+Period in Finder to reveal hidden files.
-4. In the repository on GitHub, select Settings → Pages → Source → GitHub Actions.
-5. Open Actions → Deploy Urban Quarter → Run workflow (main). The included workflow installs dependencies, builds with Vite and publishes the dist folder. Once successful, Settings → Pages shows the live link. For `lunarcit0/Urban-Quarter` the expected URL is https://lunarcit0.github.io/Urban-Quarter/ .
-
-The relative Vite base supports project Pages paths. The workflow is configured but has not been executed here. Optional Blender models still require local conversion and upload. No repository has been created or published from this environment.
-
 ## Run on macOS
 
 Requires Node.js 22+ and an internet connection for the first npm install. In Terminal, `cd` into this extracted folder, then run:
